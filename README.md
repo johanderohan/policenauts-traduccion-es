@@ -13,7 +13,7 @@ el juego: necesitas tu propia copia japonesa.
 
 ## Estado
 
-Última versión: **[v1.0](../../releases/tag/v1.0)**.
+Última versión: **[v1.1](../../releases/tag/v1.1)**. Corrige el bloqueo tras el túnel de la persecución (disco 1, acto II) y varias frases; detalles en las notas de la versión.
 
 | Parte | Estado |
 |---|---|
@@ -36,7 +36,7 @@ de producción, el guion del making (visor vertical) y unos pocos rótulos gráf
 Probado en emulador (Mednafen PSX): arranque, título, cambio de fuente, prólogo
 con subtítulos en ambas fuentes, primeros diálogos, guardado y carga, cambio de
 disco 1→2 y 2→1, los 27 bancos de guion cargados en castellano, 51 clips de voz,
-nueve vídeos, la persecución, avisos de tarjeta y el capítulo final. En Private
+nueve vídeos, la persecución completa hasta la zona residencial (v1.1), avisos de tarjeta y el capítulo final. En Private
 Collection: menús, enciclopedia con enlaces, cronología, entrevistas, making,
 créditos, actores y modo de disparos.
 
@@ -50,7 +50,8 @@ cargándolas directamente. Si encuentras un error, abre una incidencia con una c
 
 ## Cómo aplicar los parches
 
-1. Descarga los tres `.xdelta` de **[Releases](../../releases)**.
+1. Descarga los tres `.xdelta` de **[Releases](../../releases)**. Se aplican siempre
+   sobre los BIN japoneses originales, no sobre una versión anterior del parche.
 2. Comprueba que tus BIN japoneses son exactamente estos:
 
    | Disco | Serie | Tamaño | MD5 |
@@ -59,6 +60,8 @@ cargándolas directamente. Si encuentras un error, abre una incidencia con una c
    | Disco 2 | SLPS-00216 | 612.905.328 | `387c3719260194e4e6c975c0614b0dec` |
    | Private Collection | SLPS-00228 | 597.687.888 | `e231ba723a8738ac473827e9789ba76a` |
 
+   DuckStation muestra el disco 1 como «SLPM-86048»: es el nombre de su base de
+   datos, que agrupa SLPS-00215 con la reedición *the Best*; lo que cuenta es el MD5.
 3. Aplica cada parche a su disco:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "original.bin" parche.xdelta "traducido.bin"`
@@ -66,9 +69,9 @@ cargándolas directamente. Si encuentras un error, abre una incidencia con una c
 
    | Disco | Tamaño | MD5 |
    |---|---:|---|
-   | Disco 1 | 759.103.296 | `e469500fb70de336767c72b48e95b2e4` |
-   | Disco 2 | 759.103.296 | `1a0bb9e89ec7a19bd892baad5e7f7282` |
-   | Private Collection | 613.864.944 | `e0f8de0d9d725053be53027c6319b347` |
+   | Disco 1 | 759.103.296 | `4582ce7995b3805ef28100c4d89c3824` |
+   | Disco 2 | 759.103.296 | `c759393d71bea6d78a748e80d632f41d` |
+   | Private Collection | 613.864.944 | `e97e39ebe5407d865134ed0cebe89915` |
 
 5. Edita cada `.cue` para que apunte al nuevo `.bin`. Para cambiar de disco en el
    emulador, lo más cómodo es una lista `.m3u` con los dos `.cue` de la aventura.
