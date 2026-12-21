@@ -13,11 +13,11 @@ el juego: necesitas tu propia copia japonesa.
 
 ## Estado
 
-Última versión: **[v1.1](../../releases/tag/v1.1)**. Corrige el bloqueo tras el túnel de la persecución (disco 1, acto II) y varias frases; detalles en las notas de la versión.
+La versión **[1.2](../../releases/tag/v1.2)** corrige el bloqueo al elegir «Ver» al cargar una partida y traduce la sinopsis automática del título. Actualiza los dos discos de la aventura. Private Collection sigue en la 1.1.
 
 | Parte | Estado |
 |---|---|
-| Guion de la aventura | 27 bancos, 16.158 registros traducidos y con segunda lectura |
+| Guion de la aventura | 27 bancos, 16.158 registros traducidos |
 | Subtítulos de voz | 5.402 subtítulos en 1.007 clips (discos 1 y 2) |
 | Vídeos | 526 subtítulos en 39 películas, incluido el prólogo |
 | Menús, nombres y avisos | Menús, placas de nombre, tarjeta de memoria, cambio de disco y persecución |
@@ -31,7 +31,13 @@ original («ACT», «NOW LOADING», «WARNING») y el contraste de las fuentes o
 grabado dentro de los vídeos, los storyboards y notas manuscritas de las láminas
 de producción, el guion del making (visor vertical) y unos pocos rótulos gráficos.
 
+### Guardado y carga
+
+En una tarjeta sin datos de Policenauts, deja al menos tres bloques libres antes de empezar. El juego reserva espacio para la recuperación automática. Si ya hay partidas, haz una copia de la tarjeta antes de cambiar nada.
+
 ### Comprobaciones
+
+Con la versión 1.2, en Beetle PSX y DuckStation para Linux, se ha probado la carga de una partida de prueba con el resumen activado. Tras elegir «Ver», el juego regresa a la oficina y responde al mando. En Beetle PSX también se ha comprobado el guardado y la carga desde un arranque en frío. Sigue pendiente reproducir el error de guardado comunicado en una PlayStation con chip.
 
 Probado en emulador (Mednafen PSX): arranque, título, cambio de fuente, prólogo
 con subtítulos en ambas fuentes, primeros diálogos, guardado y carga, cambio de
@@ -69,14 +75,13 @@ cargándolas directamente. Si encuentras un error, abre una incidencia con una c
 
    | Disco | Tamaño | MD5 |
    |---|---:|---|
-   | Disco 1 | 759.103.296 | `4582ce7995b3805ef28100c4d89c3824` |
-   | Disco 2 | 759.103.296 | `c759393d71bea6d78a748e80d632f41d` |
+   | Disco 1 | 759.103.296 | `5fda231d3340ffac097f142a098c5cdb` |
+   | Disco 2 | 759.103.296 | `082838823a1774936397d8ab0818f242` |
    | Private Collection | 613.864.944 | `e97e39ebe5407d865134ed0cebe89915` |
 
 5. Edita cada `.cue` para que apunte al nuevo `.bin`. Para cambiar de disco en el
    emulador, lo más cómodo es una lista `.m3u` con los dos `.cue` de la aventura.
-6. Empieza una partida nueva. No se ha probado a cargar partidas guardadas con
-   la versión japonesa.
+6. Usa la tarjeta de memoria del juego para continuar. No se ha verificado la carga de estados rápidos de otras versiones.
 
 ## Créditos y aviso
 
